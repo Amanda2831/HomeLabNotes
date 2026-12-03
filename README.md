@@ -6,7 +6,7 @@ Notes while creating a JellyFin Home lab project.
  Tutorial: https://budgethomelab.com/guides/jellyfin-setup-guide/
 
 I started this project to gain hands-on experience with Linux, Docker, and virtual machines by setting up a self-hosted media server with Jellyfin.
-##Software Used
+## Software Used
 Jellyfin
 Ubuntu
 Docker & Docker Compose

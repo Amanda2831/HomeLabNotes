@@ -3,7 +3,7 @@
 Notes while creating a JellyFin Home lab project.
 
 ## JellyFin Media Server Setup (10/27/2026 - 12/3/2026)
-# Tutorial: https://budgethomelab.com/guides/jellyfin-setup-guide/
+ Tutorial: https://budgethomelab.com/guides/jellyfin-setup-guide/
 
 I started this project to gain hands-on experience with Linux, Docker, and virtual machines by setting up a self-hosted media server with Jellyfin.
 ##Software Used

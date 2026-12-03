@@ -1,5 +1,4 @@
 # HomeLabNotes
-# HomeLabNotes
 Notes while creating a JellyFin Home lab project.
 
 ## JellyFin Media Server Setup (10/27/2026 - 12/3/2026)
